@@ -57,6 +57,7 @@ M.config = function()
 	vim.lsp.config("ty", { capabilities = capabilities })
 	-- vim.lsp.config("vtsls", { capabilities = capabilities })
 	vim.lsp.config("yamlls", { capabilities = capabilities })
+	vim.lsp.config("zls", { capabilities = capabilities })
 	vim.diagnostic.config({
 		virtual_text = true,
 		underline = false,

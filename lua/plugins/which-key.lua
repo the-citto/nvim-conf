@@ -54,6 +54,13 @@ M.config = function()
 			end,
 			desc = "cargo run",
 		},
+		{
+			"<leader>rm",
+			function()
+				vim.cmd("silent !tmux send-keys -t " .. vim.g.send_to_repl_pane .. " 'make' C-m")
+			end,
+			desc = "make",
+		},
 		{ "<leader>s", group = "Telescope", mode = { "n", "v" } },
 		{ "<leader>sc", "<cmd>Telescope commands<cr>", desc = ":Telescope commands" },
 		{ "<leader>sf", "<cmd>Telescope find_files<cr>", desc = ":Telescope find_files" },

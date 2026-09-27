@@ -34,6 +34,7 @@ M.config = function()
 		"toml",
 		"tsx",
 		"typescript",
+		"zig",
 		"yaml",
 	})
 	vim.api.nvim_create_autocmd("FileType", {

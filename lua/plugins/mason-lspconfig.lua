@@ -35,6 +35,7 @@ local M = {
 			"ty",
 			-- "vtsls",
 			"yamlls",
+			"zls",
 		},
 	},
 }

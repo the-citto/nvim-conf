@@ -27,6 +27,7 @@ M.config = function()
 			["terraform-vars"] = { "terraform_fmt" },
 			typescript = { "deno_fmt" },
 			typescriptreact = { "deno_fmt" },
+			zig = { "zigfmt" },
 			yaml = { "deno_fmt" },
 		},
 	})
