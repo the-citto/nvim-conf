@@ -32,7 +32,7 @@ local M = {
 			"terraformls",
 			"tflint",
 			-- "ts_ls",
-			"ty",
+			-- "ty",
 			-- "vtsls",
 			"yamlls",
 			"zls",
