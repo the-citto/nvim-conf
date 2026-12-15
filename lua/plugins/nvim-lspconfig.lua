@@ -54,7 +54,12 @@ M.config = function()
 	vim.lsp.config("terraformls", { capabilities = capabilities })
 	vim.lsp.config("tflint", { capabilities = capabilities })
 	-- vim.lsp.config("ts_ls", { capabilities = capabilities })
-	vim.lsp.config("ty", { capabilities = capabilities })
+	local is_windows = vim.fn.getcwd():match("^/mnt/[a-zA-Z]/") ~= nil
+	if is_windows then
+		vim.lsp.enable("ty", false)
+	else
+		vim.lsp.config("ty", { capabilities = capabilities })
+	end
 	-- vim.lsp.config("vtsls", { capabilities = capabilities })
 	vim.lsp.config("yamlls", { capabilities = capabilities })
 	vim.lsp.config("zls", { capabilities = capabilities })
@@ -62,7 +67,7 @@ M.config = function()
 		virtual_text = true,
 		underline = false,
 	})
-	local no_jump_servers = { "pyright", "ruff" }
+	local no_jump_servers = { "ty", "ruff" }
 	vim.api.nvim_create_autocmd("LspAttach", {
 		group = vim.api.nvim_create_augroup("UserLspConfig", {}),
 		callback = function(ev)
