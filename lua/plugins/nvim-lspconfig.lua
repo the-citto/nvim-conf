@@ -46,7 +46,8 @@ M.config = function()
 	vim.lsp.config("pyright", { capabilities = capabilities })
 	vim.lsp.config("ruff", { capabilities = capabilities })
 	vim.lsp.config("rust_analyzer", { capabilities = capabilities })
-	vim.lsp.config("taplo", { capabilities = capabilities })
+	-- vim.lsp.config("taplo", { capabilities = capabilities })
+	vim.lsp.config("tombi", { capabilities = capabilities })
 	vim.lsp.config("tailwindcss", {
 		capabilities = capabilities,
 		root_dir = require("lspconfig").util.root_pattern("deno.json", "deno.jsonc", ".git"),
